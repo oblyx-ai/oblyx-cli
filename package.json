@@ -1,6 +1,6 @@
 {
   "name": "@oblyx-app/cli",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Oblyx CLI: private AI from your terminal. Every model, one balance, no prompt logs.",
   "type": "module",
   "bin": {
