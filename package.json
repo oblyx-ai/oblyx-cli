@@ -1,0 +1,39 @@
+{
+  "name": "@oblyx-app/cli",
+  "version": "1.0.1",
+  "description": "Oblyx CLI: private AI from your terminal. Every model, one balance, no prompt logs.",
+  "type": "module",
+  "bin": {
+    "oblyx": "bin/oblyx.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "llm",
+    "chat",
+    "privacy",
+    "openai-compatible",
+    "oblyx"
+  ],
+  "homepage": "https://oblyx.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oblyx-ai/oblyx-cli.git"
+  },
+  "author": "Oblyx <dev@oblyx.app>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/oblyx-ai/oblyx-cli/issues"
+  },
+  "license": "MIT"
+}
